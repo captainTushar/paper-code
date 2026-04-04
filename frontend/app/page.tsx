@@ -9,7 +9,7 @@ const PaperViewer = dynamic(() => import('@/components/PaperViewer'), {
   loading: () => <div className="glass-panel w-full h-full flex items-center justify-center text-gray-500">Loading Viewer...</div>
 });
 
-const API_Base = "http://localhost:8000/api";
+const API_Base = "https://paper-code-h0dg.onrender.com/api";
 
 export default function Home() {
   const [file, setFile] = useState<File | null>(null);
